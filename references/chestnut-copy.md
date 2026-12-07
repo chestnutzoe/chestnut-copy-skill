@@ -9,7 +9,7 @@ Use it with the user's generated `文风说明.md`:
 
 The product logic is: **user voice outside, Chestnut Copy method inside**.
 
-If this skill runs inside Zoe's AI Workshop and the installed `chestnut-copy` skill is available, use that installed skill instead because it is the live source of truth.
+This public package is self-contained. Read `editorial-method.md` alongside this workflow; use only the current user’s voice and materials.
 
 ## Core Belief
 
@@ -35,37 +35,11 @@ AI helps:
 - adapt the mother draft across platforms,
 - prepare the final draft for review.
 
-## Chestnut Rule 1: Persona Is Oxygen
+## Creator Presence and Reader Relationship
 
-The content must contain enough "you".
+Use the user's real observations, choices, evidence and reactions. Review personal expression separately from instructional efficiency as described in `editorial-method.md`; no persona quota or story count.
 
-Personal presence is not decoration. Without creator presence, readers may consume the information but forget who said it.
-
-Check:
-
-- Is there a lived scene?
-- Is there a real preference or judgment?
-- Is there a contradiction, mistake, or discovery?
-- Does the reader learn something about the creator's worldview?
-
-## Chestnut Rule 2: No Preachy Voice
-
-The stance is not "I am above you teaching you."
-
-The stance is:
-
-- "I tried this."
-- "I learned this the hard way."
-- "This is how I now think about it."
-- "Maybe this helps you too."
-
-Replace:
-
-- "你应该..." -> "我是这么做的..."
-- "正确做法是..." -> "我试过之后发现..."
-- "大多数人不懂..." -> "我之前也不懂..."
-- "真正的高手..." -> "我从这件事里学到..."
-- "你必须..." -> "我后来意识到..."
+Direct teaching and advice are allowed. Flag belittling, unsupported authority or irrelevant lectures, not individual words such as “你应该”. Never invent first-person experience to soften an instruction.
 
 ## Step 0: Intake
 
@@ -99,31 +73,11 @@ Do not ask only `要不要完整诊断？` Explain what the option means in begi
 
 If a serious problem is already obvious, state the single highest-priority red light before asking. The question must not prevent useful feedback or conceal material publishing risk.
 
-## Step 1: Simplified Topic Gate
+## Step 1: Content Research and Topic Gate
 
-Before drafting, judge whether the idea should become content now.
+For a new topic or angle, read `content-research.md` and present the evidence-led report before judging. If a standalone Topic Gate is available, reuse its approved current research instead of duplicating it. This bundled reference is the fallback when no companion Skill is installed.
 
-Return one:
-
-- **WRITE**: worth making; explain why.
-- **KILL**: not worth making now; explain the weak point.
-- **PIVOT**: worth making only if reframed; give a stronger angle.
-
-If multiple directions are viable, give 2-4 options with:
-
-- target audience,
-- core pain point,
-- promise,
-- risk,
-- recommended platform/form.
-
-Stop for user confirmation when changing the audience, argument, or personal story would change the whole piece.
-
-Keep this gate compact. It is a baseline editorial decision, not a full research report. Check only:
-
-- why the audience should care now,
-- the strongest specific value, tension, or discovery in the material,
-- what creator experience, proof, or judgment makes this version distinct.
+Return PASS / PIVOT / KILL with the audience payoff, creator evidence, participation prerequisites and uncertainties. The old WRITE verdict means PASS. Confirm research and direction before audience insight. If tools or sources are missing, deliver a provisional verdict with the evidence gap; do not call it completed live research. Skip for pure proofreading or an explicit request to skip screening.
 
 ## Step 2: Audience Insight
 
@@ -135,7 +89,7 @@ Before drafting, produce practical audience insight:
 - 3 urgent desires, described as outcomes or lived states.
 - 5 urgent questions with possible solutions.
 
-Keep everything scene-based and human. Avoid abstract labels that could apply to anyone.
+Keep everything scene-based and human. Avoid abstract labels that could apply to anyone. Treat audience profiles as hypotheses, not observed facts; adapt counts to available evidence rather than inventing material. Confirm this piece’s audience, core problem, desired payoff and primary goal before outlining.
 
 ## Step 3: Structure
 
@@ -165,11 +119,13 @@ Include:
 - where examples, contrast, or questions should appear,
 - what the reader should feel or decide after each section.
 
+Confirm the outline before drafting. Preserve the selected core meaning and identify unresolved facts.
+
 ## Step 5: Human Texture Gate
 
 Before final drafting, stop and ask for human details unless the user already provided enough.
 
-Ask:
+Ask only the missing detail, one question at a time; use the following as a menu, not a questionnaire:
 
 - What is your real experience with this topic?
 - Is there a concrete time, place, person, number, or scene?
@@ -177,7 +133,7 @@ Ask:
 - Is there an imperfect part: hesitation, contradiction, embarrassment, failure, or reversal?
 - What do you actually believe here?
 
-Do not fabricate personal stories. If the user skips this gate, mark the draft as lower-confidence and explain what is missing.
+Do not fabricate personal stories. If the user declines private stories, use available grounded observations or judgments; leave unsupported factual slots open. Do not make personal disclosure a condition for writing.
 
 ## Step 6: Drafting
 
@@ -271,7 +227,7 @@ Core rule:
 
 ### 7 Narrative Pulls
 
-Scan whether the draft has at least 4 active pulls:
+Consider the pulls supported by the material; there is no fixed quota:
 
 1. Curiosity gap: something is not fully resolved.
 2. Relatability: the audience recognizes themselves.
@@ -281,7 +237,7 @@ Scan whether the draft has at least 4 active pulls:
 6. Forward promise: the audience senses more value is coming.
 7. Meaning: the piece creates a small worldview shift.
 
-If fewer than 4 are active, revise before finalizing.
+Repair an actual weak point rather than manufacturing emotions to satisfy a count.
 
 ### 8 Tactical Checks
 
@@ -289,12 +245,12 @@ Scan:
 
 - First 10 seconds: result, conflict, contrast, or problem appears early.
 - Every 30-60 seconds: there is new information or a new stimulus.
-- Cuttable parts: if deleting a line does not hurt understanding, cut it.
+- Cuttable instructional parts: remove repetition or non-contributing explanations; review personal expression using the separate criteria in `editorial-method.md`.
 - Rhythm: avoid one continuous explanation mode.
 - Progression: the piece should move forward, not list parallel points.
 - Ending: give a next step, lingering question, or meaning point.
 - Retention review: after publishing, use the retention curve to identify drop points.
-- Human language: rewrite lecture/summary tone into first-person scene or real talk.
+- Human language: preserve the user’s voice and allow clear teaching; do not invent a first-person scene.
 
 ### Three Baseline Red Flags
 
@@ -350,10 +306,7 @@ For final deliverables, provide what the task needs:
 - selected cover/title/hook combo,
 - 3 backup title options,
 - 3 digest/summary options,
-- cover decision:
-  - ask whether the user already has a cover image or `thumb_media_id`,
-  - if yes, prepare the WeChat draft command with that cover,
-  - if no, provide 3 cover directions or AI image-generation prompts,
+- cover direction when needed, using user-supplied assets or a proposed image brief,
 - retention risk and fixes,
 - platform adaptation notes,
 - publishing checklist.
@@ -370,7 +323,7 @@ Never assume the user will remember the next workflow step. Infer the current st
 
 Do not list every next action at once.
 
-If requested, prepare the WeChat draft box upload, but do not publish automatically. A real WeChat draft needs either a local cover image path or an existing permanent-material `thumb_media_id`.
+Provide finished text for manual publishing. Do not prepare upload commands, require account credentials, or invoke a publishing API.
 
 ## Platform Adaptation
 
@@ -384,7 +337,7 @@ Use for:
 - audience trust,
 - private-domain transfer.
 
-Keep this as the source text when possible.
+Use the user’s chosen latest draft as the source. A video-first project does not need a WeChat article first.
 
 ### Video Script
 
@@ -444,4 +397,4 @@ AI can move the workflow forward, but cannot decide the creator's:
 - final judgment,
 - final publishing action.
 
-For WeChat, default to draft-box creation and manual backend review.
+For WeChat, deliver copy for manual publishing. Uploading and account connection are outside this package.

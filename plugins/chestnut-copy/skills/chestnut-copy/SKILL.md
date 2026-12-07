@@ -35,7 +35,7 @@ If a `文风说明.md` exists, load it before drafting. If not, ask whether the 
 
 ## Required Reference
 
-Read `references/chestnut-copy.md` when writing, rewriting, evaluating, or adapting copy.
+Read `references/chestnut-copy.md` and `references/editorial-method.md` when writing, rewriting, evaluating, or adapting copy. For a new topic, also read `references/content-research.md`; reuse approved relevant research for local edits.
 
 That file contains the detailed workflow:
 
@@ -63,6 +63,8 @@ That file contains the detailed workflow:
 - Do not jump straight to final copy when the angle is weak.
 - Do not let the user skip cover/title/hook decisions; this is where many creators lose reach.
 - Do not fabricate personal stories.
+- Confirm research/angle, audience/problem, and outline before progressing; ask missing personal-detail questions one at a time. Reuse already confirmed answers.
+- Sponsored work uses the same writing workflow; an available brand-deal Skill adds brief and PR review constraints without replacing it.
 - Keep the user's point of view, lived scenes, and final judgment visible.
 - Keep voice and layout separate.
 - When the content may become video or short-form, include a retention scan.

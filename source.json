@@ -1,11 +1,13 @@
 {
   "repository": "chestnutzoe/chestnut-skills",
-  "commit": "2846a6244e1c784e8bb685af822f3b62c4897bf5",
+  "commit": "f093456f45732e30517b20eefc7f7e91770c7345",
   "path": "skills/chestnut-copy",
   "skill": "chestnut-copy",
   "files": [
     "SKILL.md",
     "agents/openai.yaml",
-    "references/chestnut-copy.md"
+    "references/chestnut-copy.md",
+    "references/content-research.md",
+    "references/editorial-method.md"
   ]
 }
