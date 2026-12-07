@@ -30,7 +30,7 @@
 
 内容在 [总仓库的 skills/chestnut-copy](https://github.com/chestnutzoe/chestnut-skills/tree/main/skills/chestnut-copy) 修改。本仓库由 GitHub Actions 自动发布，不手动维护第二份。修订请提交到总仓库；这里的 Issue 可以用来反馈此 Skill 的问题。
 
-本次来源：[提交 c316b9a8000b](https://github.com/chestnutzoe/chestnut-skills/commit/c316b9a8000bad4a609847413e8bc33654cebf16)。对应文件清单见 [source.json](source.json)。
+本次来源：[提交 f4a692e0f2be](https://github.com/chestnutzoe/chestnut-skills/commit/f4a692e0f2be76ff05601e375b4e5e05392e5984)。对应文件清单见 [source.json](source.json)。
 
 ## 旧用户兼容
 

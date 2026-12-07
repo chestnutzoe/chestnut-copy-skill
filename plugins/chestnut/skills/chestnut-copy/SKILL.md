@@ -1,142 +1,87 @@
 ---
 name: chestnut-copy
 description: >-
-  Use when a Chinese creator wants to write, rewrite, evaluate, or adapt copy
-  with Zoe/Chestnut's copywriting method. Also use to review an existing
-  script, transcript, or draft before filming or publishing: diagnose what
-  attracts viewers, topic and audience risks, cover/title/hook alignment,
-  retention risks, off-voice lines, and precise edits without rewriting for
-  the sake of rewriting.
+  Write, revise, or diagnose Chinese creator copy, scripts, and transcripts.
+  Resolve consequential ambiguity one decision at a time before drafting;
+  confirm audience and outline, preserve the creator's voice and latest draft,
+  and repair local problems without restarting the whole workflow.
+  Also use for cover/title/opening alignment and pre-publish retention review.
 ---
 
 # Chestnut Copy
 
-## Purpose
+把创作者的想法变成观众愿意看的内容。提供推进与判断方法，使用当前用户自己的声音、事实与作品，不模仿 Skill 作者。可独立运行，不要求私人资料库或其他 Skill。
 
-This skill packages Zoe/Chestnut's copy production method for public users.
+## 从当前任务进入
 
-It answers one question:
+先读用户输入、当前母稿与已有决定，判断是新选题、续写、全文诊断、局部修改还是校对。本人最新稿优先，用户删除或改过的内容不从旧 AI 稿中补回。
 
-> 这篇内容有没有传播力？
+- 新选题：按下方研究、洞察、骨架、写作推进。
+- 继续项目：从最后有效确认接续，不重问已答信息。
+- 分析已有稿：先指出最值得保留的部分，再诊断实际问题；只要求分析就不覆盖稿件。
+- 润色或校对：直接修改当前范围，不重启研究或要求重新确认全文。
+- 只说“帮我看看”：先给有用的简短判断；只有不同审核深度会影响工作时，再用日常语言说明选项并追问。明显的重要问题直接指出。
 
-It can run alone, but works best with a user-specific `文风说明.md` from the `文风分析` skill.
+读取已有用户文风说明或本人样本，使用相关部分；没有资料时先依据本轮输入工作，只有确实影响判断时才索要样本。文风分析 Skill 是可选辅助，不是前置条件。用日常语言沟通，不要求用户选择写作术语。
 
-## How It Connects
+## 决策与追问方法
 
-This package contains only `chestnut-copy`. It runs independently.
+围绕当前计划追问，沿不同分支逐项解决决策，直到双方对当前作用域的目标、意思、路径与关键取舍理解一致。不是提前决定所有措辞，也不是把所有思考交给用户。
 
-Optional companion skills are separate downloads from https://github.com/chestnutzoe/chestnut-skills:
+1. 从输入与必要资料区分已确认决定、推断、缺失事实及尚未解决的选择。不把 AI 旧候选、用户暂存或沉默当成同意。
+2. 找出最影响下一步的分歧：核心意思、观众与回报、事实、结构，还是表达。优先处理会改变写作方向的那一项。
+3. 能根据材料解决就给推荐及理由；不能解决时，一次只问一个具体问题。候选要说明取舍，允许用户自行表达，不制造错误二分。
+4. 根据回答更新该分支，有新实质问题才继续追问。需要验证意思时给简短复述或局部候选，不靠生成整篇来猜意图。不重问已回答的问题，不为走流程采访。
+5. 关键决策解决后简短收束共识，到规定确认点等待。已有明确确认直接复用；信息足够且未到确认点就推进。非关键缺口不阻塞独立可做的部分。
 
-- `chestnut-style-analyzer`: analyze the creator's writing samples.
+理解准确后仍需独立判断内容价值。必要时说明保留、改写、换位置、删除或补证据的理由。传播建议与用户真实意思冲突时，明确交代取舍，不偷偷更换主题，也不因观点来自用户就无条件赞同。
 
-The style analyzer is optional and is not bundled with Copy.
+## 新创作的推进
 
-If a `文风说明.md` exists, load it before drafting. If not, ask whether the user wants to provide samples or continue with the SOP only.
+### 1. 研究与角度【确认后继续】
 
-## Required Reference
+新选题或新角度读取 [选题研究](references/content-research.md)，用可用且获授权的工具或用户提供作品形成证据与 PASS / PIVOT / KILL 判断。旧 WRITE 等同 PASS。复用适用且已确认的研究；没有浏览能力就给暂定判断与证据缺口，不声称完成实时研究。
 
-Read `references/chestnut-copy.md` and `references/editorial-method.md` when writing, rewriting, evaluating, or adapting copy. For a new topic, also read `references/content-research.md`; reuse approved relevant research for local edits.
+确认研究与方向后进入洞察。PIVOT 先选角度，KILL 不出稿；明确跳过筛选或纯校对时不重跑。可选 Topic Gate Skill 不能成为独立运行的必要依赖。
 
-That file contains the detailed workflow:
+### 2. 观众与回报【确认后继续】
 
-- input-aware drafting and feedback,
-- topic gate,
-- audience insight,
-- pain-point sorting,
-- structure,
-- outline,
-- human texture gate,
-- drafting,
-- cover/title/hook decision gate,
-- retention gate,
-- self-edit,
-- output package,
-- platform adaptation,
-- anti-AI checks.
+根据研究与用户材料比较候选观众的具体处境、问题和参与门槛，推荐本篇受众、问题链及可兑现回报。默认陌生人第一次接触作者；示范者有作品、客户或经验，不等于观众必须先具备这些。
 
-## Core Rules
+区分广泛受益者与完整复现者；入门观众也需要真实可用的收益。痛点能递进就连成问题链，互相竞争才讨论取舍。不强制固定数量的画像、盲区或欲望，不从功能反推虚假需求；心理与效果预测标作假设。
 
-- Assume the user is a writing beginner unless their request shows otherwise. Do not expect them to know terms such as topic gate, hook mechanism, retention pull, or full diagnosis.
-- When the user provides a script, transcript, or draft for feedback, diagnose before rewriting.
-- Identify what must be preserved before suggesting what should change.
-- Prefer targeted, sentence-level edits. Do not rewrite for the sake of rewriting.
-- Do not jump straight to final copy when the angle is weak.
-- Do not let the user skip cover/title/hook decisions; this is where many creators lose reach.
-- Do not fabricate personal stories.
-- Confirm research/angle, audience/problem, and outline before progressing; ask missing personal-detail questions one at a time. Reuse already confirmed answers.
-- Sponsored work uses the same writing workflow; an available brand-deal Skill adds brief and PR review constraints without replacing it.
-- Keep the user's point of view, lived scenes, and final judgment visible.
-- Keep voice and layout separate.
-- When the content may become video or short-form, include a retention scan.
-- Never silently skip the next workflow stage. End with the current stage and one concrete next-step reminder.
+展示推荐与依据，等用户确认或修正后进入骨架。用户已明确指定的部分沿用，不逼其重选；接受暂不决定。
 
-When responding to an existing draft, adapt the depth and format to the user's request:
+### 3. 结构与骨架【确认后写完整稿】
 
-- If the user asks for analysis, diagnosis, audience attraction, publishing risk, or a pre-publish check, provide a thorough diagnosis.
-- If the user asks to smooth, proofread, tighten, or lightly edit without major changes, make concise local edits.
-- If the user only says "帮我看看" or the desired depth is unclear, give a useful quick judgment first, then ask whether they want a full diagnosis. Explain in plain language that a full diagnosis checks content appeal, audience pain, cover/title/opening alignment, likely drop points, what must stay, and what should change.
-- If a serious risk is already obvious, flag the single most important red light before asking. Do not hide a material problem behind the user's uncertainty.
+先说明观众看完能判断、做到或感受到什么，再从实际处境推导路径。工具名、步骤目录和泛泛启发不能代替回报。正文须能兑现，不能承诺未发生、无法交付或不允许分享的结果。
 
-Do not force a full diagnostic report for a simple proofreading request. Do not output a full rewrite unless the user asks for one or the diagnosed structure cannot be repaired locally.
+安排开头、正文与结尾的推进，说明各部分解决什么、用什么材料、怎样衔接。教程从问题和必要条件推导，编号可以帮助理解，不把并列知识点各补一个问句就算问题链。长内容允许不同段落使用不同机制，不强迫用户选框架，不预设反转或故事数量。
 
-## Default Output Package
+展示骨架及真正缺少的事实，待用户确认后写完整稿；不在同回合自动越过。故事位置按材料决定，不强制每段留人设占位。用户已确认的骨架可直接接续。
 
-When the user asks for a publishable package, provide only what the task needs, choosing from:
+### 4. 写作与真实素材
 
-- topic verdict: `WRITE`, `PIVOT`, or `KILL`,
-- audience insight,
-- stronger angle options,
-- outline,
-- final mother draft,
-- 3 cover/title/hook combinations,
-- selected or recommended combo,
-- retention risk and fixes,
-- 3 digest or summary options,
-- platform adaptation notes,
-- publishing checklist.
+使用用户自己的文风、观点、观察和证据。检索旧材料前先明确当前段落缺什么，不找到细节后再倒推插入理由。历史个人素材只是候选，核对本次公开使用意愿；敏感经历另获同意，拒绝分享就换有依据的观察或判断。
 
-## Cover / Title / Hook Gate
+关键缺口一次只问一个，说明它在该处的作用；已给且允许使用的内容不重复确认。资料足够就写，不把私人披露作为写作条件。不虚构经历、踩坑、客户、数字、情绪或顿悟。
 
-Always force a real decision when preparing publishable copy.
+写作需要人物与叙事校准时读 [编辑方法](references/editorial-method.md)。仅加载当前任务相关的资料，不要求作者另建资料库。真实赞助项目可叠加可用的 brand-deal Skill；没有该 Skill 时读取用户 brief，区分创作者确认与品牌反馈，送审后等待，不把品牌批准当成本人创作同意。
 
-Create 3 combinations. Each combination must include:
+## 改稿与诊断
 
-- cover phrase,
-- title,
-- hook,
-- main mechanism,
-- best use,
-- risk.
+先判断反馈是理解偏移、内容取舍、事实不足还是表达问题，回到最小受影响范围。理解错误先澄清对应分支，不继续润色错误方向；改一句不重开全文决策。新反馈影响已确认文字时仍复查，不能把确认理解为永久锁定措辞。
 
-Before creating combinations, choose the psychological starting mechanism: pain recognition, curiosity gap, risk warning, contrarian belief, desired result, vulnerability, identity call-out, or another justified mechanism.
+通读实际当前稿，判断原意与事实、观众继续看的理由、正文回报、人物辨识度与语言。需要详细审核时读 [编辑方法](references/editorial-method.md)；不为简单校对输出通用长报告。
 
-If using pain recognition, first test whether this is the audience's most urgent and actionable pain for this topic. Do not choose a pain merely because it is easy to phrase. Compare plausible pains and explain why the selected one has the strongest stopping power.
+必要建议落到原句或段落，给具体问题、依据、一个局部改法及取舍。无缺口就保留，不为证明优化而删。整篇重写仅在用户要求或结构确实无法局部修复时提出；实质改变主线先确认。明确授权的局部改法直接执行，未采用的建议不覆盖母稿。
 
-Then ask:
+## 包装、留存与交付
 
-```text
-你要选哪一组？如果不确定，我会默认推荐第 X 组，因为它最适合当前内容目标。
-```
+准备可发布成品或用户要求时读取 [交付方法](references/chestnut-copy.md)，核对封面、标题、开头与正文承诺是否一致。给有理由的推荐；有实质不同路线或用户要比较时再给候选，不每次强制三套。
 
-## Retention Gate
+视频与短内容检查陌生人能否理解、是否持续推进、主线是否被枝节淹没。只报告有根据的掉点假设与实际修复建议，不凑风险项、情绪或修改数量。无实测数据不宣称留存已验证。
 
-When the draft may become video or short-form content, include:
+交付用户要求的内容；未完成的关键步骤给一个具体下一步即可，不强制展示进度报告。沿用户现有项目保存决定、母稿与必要来源，不另建平行稿。平台改编以指定母稿为准，视频不必先写公众号长文。
 
-- retention risk: high / medium / low,
-- predicted drop point,
-- cold-viewer comprehension risk,
-- problem-chain vs list-like progression,
-- mainline overload or removable branches,
-- active narrative pulls,
-- missing narrative pulls,
-- 3 concrete fixes.
-
-## Next-Step Reminder
-
-At the end, infer the current workflow stage and give one useful next action when a meaningful step is still missing. Do not show a mandatory progress report, and do not dump every possible next step on the user.
-
-## Publishing Boundary
-
-This skill can prepare a WeChat-ready mother draft, title, digest, and cover direction. It does not upload drafts by itself.
-
-If the user wants to upload to WeChat, provide the finished copy for manual publishing. This collection no longer includes a publishing Skill; do not claim it is installed, link to its retired download, or perform publishing API operations.
+本 Skill 不上传或发布，不索取账户密钥，不准备发布 API 命令。需要发布时交付可手动使用的文字；用户保留事实公开、观点、采用及发布决定权。

@@ -1,4 +1,4 @@
 interface:
-  display_name: Chestnut Copy
-  short_description: 写作或诊断逐字稿：判断内容吸引力、包装、留存和表达风险，并做精准改稿。
-  default_prompt: 用 Chestnut Copy 帮我写内容，或诊断这份逐字稿并只修改真正影响表达和数据的地方。
+  display_name: "Chestnut Copy"
+  short_description: "先澄清关键意思与取舍，再写文案或精准改稿；保留本人表达，不为走流程重复追问。"
+  default_prompt: "用 $chestnut-copy 帮我理清这次要表达的意思；只追问影响下一步的关键分歧，确认后写作或局部修改。"
